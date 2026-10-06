@@ -20,4 +20,13 @@
   if (yearEl) {
     yearEl.textContent = new Date().getFullYear();
   }
+
+  // Conversão Google Ads: clique em link do WhatsApp
+  document.querySelectorAll('a[href*="wa.me"]').forEach(function (link) {
+    link.addEventListener('click', function () {
+      if (typeof gtag === 'function') {
+        gtag('event', 'conversion', { 'send_to': 'AW-18496447733/jO3TCNXe0pIdEPXJ5fNE' });
+      }
+    });
+  });
 })();
