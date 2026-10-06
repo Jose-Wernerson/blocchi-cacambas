@@ -4,3 +4,6 @@ logo.jpeg
 .env*
 video/hero-source.mp4
 .playwright-mcp/
+
+# credenciais locais (nunca versionar)
+blochhi-cacambas-acessos/
